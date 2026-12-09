@@ -11,5 +11,7 @@ while True:
         print("Bot: Apply for a bus pass at the transport office.")
     elif "canteen" in question:
         print("Bot:the canteen is available on the college campus")
+    elif "exam" in question:
+        print("check the exam timetable on the college notice board")
     else:
         print("Bot: I do not know. Please contact the office.")
