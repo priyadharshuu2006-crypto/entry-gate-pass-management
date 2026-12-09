@@ -9,5 +9,7 @@ while True:
         print("Bot: The library is open 8:30 am to 6:00 pm, Monday to Saturday.")
     elif "bus" in question:
         print("Bot: Apply for a bus pass at the transport office.")
+    elif "canteen" in question:
+        print("Bot:the canteen is available on the college campus")
     else:
         print("Bot: I do not know. Please contact the office.")
